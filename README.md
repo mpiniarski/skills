@@ -17,6 +17,11 @@ See the [full CLI docs below](#install).
 
 ## Skills
 
+### [`/session-recall`](skills/session-recall/README.md)
+
+Search and load relevant context from past local Kiro sessions without exposing secret values.
+
+
 ### [`/efficient-fable`](skills/efficient-fable/README.md)
 
 Use Claude Fable as the orchestrator, architect, synthesizer, and final judge
